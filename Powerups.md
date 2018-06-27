@@ -26,3 +26,6 @@ So now to the exciting part! (Of the exciting part). The Actuators. The actuator
 The save button is the next button in line. This button prays to the programming gods and asks them if they accept your powerup. 99.99% of the time it works, the remaining 0,01% are bugs ( guess who gets blamed for that ).
 # Your Last Words
 If your not happy with your first born child ( or the powerup you just made ) then you can always press the DELETE or ABORT buttons. These buttons will brutally murder whatever youve spent 9 months on breading and will get you back to the drawingboard.
+
+# Welcome to heaven
+Now that you have been enlightened with the magical powers to understand premature death we can be friends. If you think this tutorial sucks and that you wasted your time reading it than I want to say "HA! Sucks to be you!". Othewise, thanks for reading and I hope you'll produce many nice poweru .. Babies. ~Lucemans
