@@ -17,7 +17,7 @@ So to get yourself started, if you haven't done this already, your execute `/usa
 # Standing up
 So now you're in a menu with allllll the powerups you've made so far. (Probably none since your reading this). So what we are going to do is create a new one. "How do we do that?" Your asking. Well, easy, you click the inksac that in EVERY single menu made by me means "new". So just click it.
 # First Steps
-If everything has gone right so far ( lets hope so or otherwise this tutorial is not for you ) you should be presented with a menu for creating your powerup. The first Items youll emcounter are two anvils. Upon clicking these they will prompt you in chat to enter a name or a description for the powerup you are creating. If you lack the ability to come up with a name, then you should quit making powerups IMMEDIATLY!!
+If everything has gone right so far ( lets hope so or otherwise this tutorial is not for you ) you should be presented with a menu for creating your powerup. The first Items youll encounter are two anvils. Upon clicking these they will prompt you in chat to enter a name or a description for the powerup you are creating. If you lack the ability to come up with a name, then you should quit making powerups IMMEDIATLY!!
 # Pooping in you diaper
 So now you have some more shiny buttons left to your use. The next button you'll encouter due to it being the third in row is the icon for your powerup. If you click the button you can choose between either some skulls that I thought looked neat and might inspire some mapmaking (Premade). Or a skull you are holding (if any) (Custom).
 # Your First Time
