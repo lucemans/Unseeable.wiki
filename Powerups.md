@@ -18,3 +18,11 @@ So to get yourself started, if you havent done this already, your execute `/usa 
 So now your in a menu with alll the powerups youve made so far. (Probably none since your reading this). So what we are going to so is create a new one. "How do we do that?" Your asking. Well, easy, you click the inksac that in EVERY single menu means "new". So just click it.
 # First Steps
 If everything has gone right so far ( lets hope so or otherwise this tutorial is not for you ) you should be presented with a menu for creating your powerup. The first Items youll emcounter are two anvils. Upon clicking these they will prompt you in chat to enter a name or a description for the powerup you are creating. If you lack the ability to come up with a name, then you should quit making powerups IMMEDIATLY!!
+# Pooping in you diaper
+So now you have some more shiny buttons left to your use. The next button you'll encouter due to it being the third in row is the icon for your powerup. If you click the button you can choose between either some skulls that I thought looked neat and might inspire some mapmaking (Premade). Or a skull you are holding (if any) (Custom).
+# Your First Time
+So now to the exciting part! (Of the exciting part). The Actuators. The actuators are the actions that occur once a user picks up a powerup. Creating your first actuator will put you in the most akward situation ever seeing that you are both inexperienced. But give it a try, and youll like it ( I speak from experience ). Just hit the little redstone dust and slap that inksac. 
+# Marriage
+The save button is the next button in line. This button prays to the programming gods and asks them if they accept your powerup. 99.99% of the time it works, the remaining 0,01% are bugs ( guess who gets blamed for that ).
+# Your Last Words
+If your not happy with your first born child ( or the powerup you just made ) then you can always press the DELETE or ABORT buttons. These buttons will brutally murder whatever youve spent 9 months on breading and will get you back to the drawingboard.
