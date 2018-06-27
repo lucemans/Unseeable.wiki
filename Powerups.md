@@ -29,3 +29,6 @@ If your not happy with your first born child ( or the powerup you just made ) th
 
 # Welcome to heaven
 Now that you have been enlightened with the magical powers to understand premature death we can be friends. If you think this tutorial sucks and that you wasted your time reading it than I want to say "HA! Sucks to be you!". Othewise, thanks for reading and I hope you'll produce many nice poweru .. Babies. ~Lucemans
+
+# Welcome to hell
+Ha, you've been tricked. Your baby will not work. To be able to get your baby to maje money for you. You need to enable him for every single map you want to make. To do this. You have to go to the map ( lets hope you dont need a tutorial for that ) and then click the "powerup toggle" button. In that menu you have to click the glass with the name of your powerup till it breaks, or turns green. Whichever one comes first. Happy powerup making!
